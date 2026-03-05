@@ -19,5 +19,299 @@
         "reasoning": "Negative sentiment detected; Strong anger emotion detected"
       }
     }
+  },
+  {
+    "timestamp": "2026-03-05 22:45:33.659176",
+    "event_type": "ANALYSIS",
+    "data": {
+      "sentiment": {
+        "label": "negative",
+        "score": 0.982
+      },
+      "emotion": {
+        "emotion": "anger",
+        "confidence": 0.836
+      },
+      "decision": {
+        "recommended_action": "Pause posting + PR review",
+        "risk_level": "HIGH",
+        "risk_score": 85,
+        "human_approval_required": true,
+        "reasoning": "Negative sentiment detected; Strong anger emotion detected"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-05 22:47:05.653637",
+    "event_type": "ANALYSIS",
+    "data": {
+      "sentiment": {
+        "label": "negative",
+        "score": 0.87
+      },
+      "emotion": {
+        "emotion": "fear",
+        "confidence": 0.99
+      },
+      "decision": {
+        "recommended_action": "Pause posting + PR review",
+        "risk_level": "HIGH",
+        "risk_score": 85,
+        "human_approval_required": true,
+        "reasoning": "Negative sentiment detected; Strong fear emotion detected"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-05 22:47:39.496348",
+    "event_type": "ANALYSIS",
+    "data": {
+      "sentiment": {
+        "label": "negative",
+        "score": 0.976
+      },
+      "emotion": {
+        "emotion": "sadness",
+        "confidence": 0.981
+      },
+      "decision": {
+        "recommended_action": "Respond politely",
+        "risk_level": "MEDIUM",
+        "risk_score": 60,
+        "human_approval_required": true,
+        "reasoning": "Negative sentiment detected"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-05 22:47:53.430224",
+    "event_type": "ANALYSIS",
+    "data": {
+      "sentiment": {
+        "label": "negative",
+        "score": 0.976
+      },
+      "emotion": {
+        "emotion": "sadness",
+        "confidence": 0.981
+      },
+      "decision": {
+        "recommended_action": "Respond politely",
+        "risk_level": "MEDIUM",
+        "risk_score": 60,
+        "human_approval_required": true,
+        "reasoning": "Negative sentiment detected"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-05 22:48:22.067994",
+    "event_type": "ANALYSIS",
+    "data": {
+      "sentiment": {
+        "label": "positive",
+        "score": 0.994
+      },
+      "emotion": {
+        "emotion": "joy",
+        "confidence": 0.781
+      },
+      "decision": {
+        "recommended_action": "Continue",
+        "risk_level": "LOW",
+        "risk_score": 30,
+        "human_approval_required": true,
+        "reasoning": ""
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-05 22:52:19.075544",
+    "event_type": "ANALYSIS",
+    "data": {
+      "sentiment": {
+        "label": "positive",
+        "score": 0.994
+      },
+      "emotion": {
+        "emotion": "joy",
+        "confidence": 0.781
+      },
+      "decision": {
+        "recommended_action": "Continue",
+        "risk_level": "LOW",
+        "risk_score": 30,
+        "human_approval_required": true,
+        "reasoning": ""
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-05 22:53:42.974253",
+    "event_type": "ANALYSIS",
+    "data": {
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.908
+      },
+      "emotion": {
+        "emotion": "neutral",
+        "confidence": 0.824
+      },
+      "decision": {
+        "recommended_action": "Continue",
+        "risk_level": "LOW",
+        "risk_score": 30,
+        "human_approval_required": true,
+        "reasoning": ""
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-05 22:55:44.181525",
+    "event_type": "ANALYSIS",
+    "data": {
+      "sentiment": {
+        "label": "positive",
+        "score": 0.994
+      },
+      "emotion": {
+        "emotion": "joy",
+        "confidence": 0.781
+      },
+      "decision": {
+        "recommended_action": "Continue",
+        "risk_level": "LOW",
+        "risk_score": 30,
+        "human_approval_required": true,
+        "reasoning": ""
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-05 22:56:50.449382",
+    "event_type": "ANALYSIS",
+    "data": {
+      "sentiment": {
+        "label": "negative",
+        "score": 0.982
+      },
+      "emotion": {
+        "emotion": "anger",
+        "confidence": 0.532
+      },
+      "decision": {
+        "recommended_action": "Respond politely",
+        "risk_level": "MEDIUM",
+        "risk_score": 60,
+        "human_approval_required": true,
+        "reasoning": "Negative sentiment detected; Strong anger emotion detected; Low emotion confidence, reducing risk"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-05 23:10:38.124713",
+    "event_type": "ANALYSIS",
+    "data": {
+      "sentiment": {
+        "label": "negative",
+        "score": 0.982
+      },
+      "emotion": {
+        "emotion": "anger",
+        "confidence": 0.532
+      },
+      "decision": {
+        "recommended_action": "Respond politely",
+        "risk_level": "MEDIUM",
+        "risk_score": 60,
+        "human_approval_required": true,
+        "reasoning": "Negative sentiment detected; Strong anger emotion detected; Low emotion confidence, reducing risk"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-05 23:11:04.535520",
+    "event_type": "ANALYSIS",
+    "data": {
+      "sentiment": {
+        "label": "positive",
+        "score": 0.816
+      },
+      "emotion": {
+        "emotion": "joy",
+        "confidence": 0.553
+      },
+      "decision": {
+        "recommended_action": "Continue",
+        "risk_level": "LOW",
+        "risk_score": 30,
+        "human_approval_required": true,
+        "reasoning": ""
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-05 23:11:29.382694",
+    "event_type": "ANALYSIS",
+    "data": {
+      "sentiment": {
+        "label": "neutral",
+        "score": 0.908
+      },
+      "emotion": {
+        "emotion": "neutral",
+        "confidence": 0.824
+      },
+      "decision": {
+        "recommended_action": "Continue",
+        "risk_level": "LOW",
+        "risk_score": 30,
+        "human_approval_required": true,
+        "reasoning": ""
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-05 23:11:40.655206",
+    "event_type": "ANALYSIS",
+    "data": {
+      "sentiment": {
+        "label": "negative",
+        "score": 0.976
+      },
+      "emotion": {
+        "emotion": "sadness",
+        "confidence": 0.981
+      },
+      "decision": {
+        "recommended_action": "Respond politely",
+        "risk_level": "MEDIUM",
+        "risk_score": 60,
+        "human_approval_required": true,
+        "reasoning": "Negative sentiment detected"
+      }
+    }
+  },
+  {
+    "timestamp": "2026-03-05 23:11:57.678033",
+    "event_type": "ANALYSIS",
+    "data": {
+      "sentiment": {
+        "label": "negative",
+        "score": 0.87
+      },
+      "emotion": {
+        "emotion": "fear",
+        "confidence": 0.99
+      },
+      "decision": {
+        "recommended_action": "Pause posting + PR review",
+        "risk_level": "HIGH",
+        "risk_score": 85,
+        "human_approval_required": true,
+        "reasoning": "Negative sentiment detected; Strong fear emotion detected"
+      }
+    }
   }
 ]
