@@ -1,0 +1,23 @@
+[
+  {
+    "timestamp": "2026-01-13 14:29:42.932869",
+    "event_type": "ANALYSIS",
+    "data": {
+      "sentiment": {
+        "label": "negative",
+        "score": 0.983
+      },
+      "emotion": {
+        "emotion": "anger",
+        "confidence": 0.989
+      },
+      "decision": {
+        "recommended_action": "Pause posting + PR review",
+        "risk_level": "HIGH",
+        "risk_score": 85,
+        "human_approval_required": true,
+        "reasoning": "Negative sentiment detected; Strong anger emotion detected"
+      }
+    }
+  }
+]
